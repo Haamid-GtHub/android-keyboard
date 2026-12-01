@@ -28,7 +28,8 @@ jobs:
       - name: Check Out Exact Fix Branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          # Always build the tested fix branch, even when manually dispatched from master.
+          ref: haamid-editing-protection-fix-20261107
           submodules: recursive
           fetch-depth: 0
 
