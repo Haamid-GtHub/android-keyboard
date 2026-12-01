@@ -1,5 +1,7 @@
 name: Build Haamid Editing Protection Fix
 
+# Harmless workflow-file update to trigger a fresh build of the unchanged app source.
+
 on:
   push:
     branches:
